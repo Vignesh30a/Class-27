@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h1>Eval</h1>
+        <button onclick="fx()">Try!</button>
+        <script>
+            function fx(){
+                var v = 10;
+                var w = 20;
+                var x = eval("v * w") + "<br>";
+                var y = eval("2 ** 200") + "<br>";
+                var z = eval("w / v") + "<br>";
+                var a = x + y + z;
+                document.write(a);
+            }
+        </script>
+    </body>
+</html>

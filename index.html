@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h1>Array Sorting</h1>
+        <p>Click the buttons to sort the array.</p>
+        <button onclick="asc()">Ascending Order</button>
+        <button onclick="dsc()">Descending Order</button><br><br>
+        <script>
+            var a = [576, 5636, 493, 309, 345.89]
+            document.write(a + "<br>");
+            function asc(){
+                a.sort(function(a,b){return a-b});
+                document.write(a);
+            }
+            function dsc() {
+                a.sort(function(a,b){return b-a});
+                document.write(a);
+            }
+        </script>
+    </body>
+</html>

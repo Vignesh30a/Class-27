@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h1>Map Function</h1>
+        <p>Cube every number in array.</p>
+        <script>
+            var num = [12, 23, 67, 56, 90]
+            document.write("The original array is: " + num);
+            document.write("<br>");
+            function cube(a){return a**3;}
+            var newnum = num.map(cube);
+            document.write("Second array: "+newnum);
+        </script>
+
+    </body>
+</html>
